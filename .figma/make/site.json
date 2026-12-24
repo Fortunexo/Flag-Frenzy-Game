@@ -1,0 +1,10 @@
+{
+  "description": "Test your world flag knowledge in a colorful arcade-style quiz with 10 questions, instant feedback, score tracking, and replayable results.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
